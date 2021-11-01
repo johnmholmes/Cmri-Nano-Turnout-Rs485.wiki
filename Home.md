@@ -1,0 +1,8 @@
+Welcome to the Cmri-Nano-Turnout-Rs485 wiki!
+This has been setup to allow myself to learn github and show the use of the "TTL to RS485 bi-directional module with Jmri and Cmri and Arduino Nano. i had been using the cheaper 3 wire versions of the TTL to RS485 3 wire versions which require the use of Auto485 Arduino Library and also the 3rd wire need to be connected to pin 2 on the Arduino. I had a few failures with these units during setup so i decided to try the Bi-directional version. This was not a straight forward thing for me as i could not find any information how to do this unit. I contacted the sellers of the units and all they  could say it needed no software to use them. i then played with my code and changed the code which used the Auto library and called up serial.begin and this worked. its important to make sure to connect the 2 wires the correct way on the arduino. Ie for this unit Rx goes to Rx and Tx goes to Tx in most case you swop these around in other projects but not with this unit.
+
+Next stages for this repository 
+1. Add further codes maybe 2 turnouts and 6 led units based on an Arduino Nan.
+2. Add a single track level crossing which uses a block detection sensor form Cmri.
+
+
