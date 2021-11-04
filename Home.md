@@ -4,7 +4,7 @@ This has been setup to allow myself to learn github and show the use of the "TTL
 Next stages for this repository 
 1. Added the signal turnout control software. "now done"  2/11/21
 2. Add further codes for 2 turnouts and 6 led units based on an Arduino Nano. "now done"  4/11/21
-3. Add 1st Mimic panel software using a Arduino Nano.
+3. Add 1st Mimic panel software using a Arduino Nano. "now done" 4/11/21
 4. Add 2nd Mimic panel software using a Arduino Mega.
 5. Add a single track level crossing which uses a block detection sensor form Cmri.
 
