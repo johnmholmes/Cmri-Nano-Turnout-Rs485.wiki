@@ -5,7 +5,7 @@ Next stages for this repository
 1. Added the signal turnout control software. "now done"  2/11/21
 2. Add further codes for 2 turnouts and 6 led units based on an Arduino Nano. "now done"  4/11/21
 3. Add 1st Mimic panel software using a Arduino Nano. "now done" 4/11/21
-4. Add 2nd Mimic panel software using a Arduino Mega.
+4. Add 2nd Mimic panel software using a Arduino Mega. "now done 11/11/21
 5. Add a single track level crossing which uses a block detection sensor form Cmri.
 6. I have now added python script folder with some codes that i use on my  layout. Work In Progress
 7. More stuff to be added as i get better with github.
